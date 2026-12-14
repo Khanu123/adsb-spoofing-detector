@@ -1,0 +1,1257 @@
+{
+  "capture": {
+    "start": 1796220001.0,
+    "end": 1796222401.0,
+    "receiver": {
+      "lat": 51.115,
+      "lon": -0.187
+    }
+  },
+  "aircraft": [
+    {
+      "icao24": "44c123",
+      "callsign": "WZZ9558",
+      "messages": 387,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "POSITION_JUMP",
+        "VELOCITY_MISMATCH",
+        "POSITION_JUMP"
+      ]
+    },
+    {
+      "icao24": "4b50ac",
+      "callsign": "EZY7786",
+      "messages": 193,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "FROZEN_POSITION",
+        "VELOCITY_MISMATCH",
+        "POSITION_JUMP"
+      ]
+    },
+    {
+      "icao24": "41536c",
+      "callsign": "EZY2014",
+      "messages": 29,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "4332e4",
+      "callsign": "WZZ6157",
+      "messages": 34,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "4541d0",
+      "callsign": "SHT9392",
+      "messages": 30,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "470833",
+      "callsign": "UAE2593",
+      "messages": 31,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "4c9430",
+      "callsign": "EZY2503",
+      "messages": 26,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "47b7ac",
+      "callsign": "KLM9050",
+      "messages": 29,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "48bc5d",
+      "callsign": "VIR6807",
+      "messages": 29,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "43592b",
+      "callsign": "NAX2999",
+      "messages": 32,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "46af76",
+      "callsign": "AFR2661",
+      "messages": 30,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "45b6b4",
+      "callsign": "VIR3857",
+      "messages": 29,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "4ea756",
+      "callsign": "DLH5298",
+      "messages": 33,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "4fe726",
+      "callsign": "TUI560",
+      "messages": 30,
+      "trust": 0,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "GHOST_SWARM"
+      ]
+    },
+    {
+      "icao24": "4a48c2",
+      "callsign": "UAE8422",
+      "messages": 61,
+      "trust": 20,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK",
+        "VELOCITY_MISMATCH"
+      ]
+    },
+    {
+      "icao24": "4a8d41",
+      "callsign": "SHT5806",
+      "messages": 285,
+      "trust": 20,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "ALTITUDE_JUMP",
+        "BARO_GEO_DIVERGENCE"
+      ]
+    },
+    {
+      "icao24": "41e558",
+      "callsign": "AFR69",
+      "messages": 352,
+      "trust": 45,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "DUPLICATE_ICAO"
+      ]
+    },
+    {
+      "icao24": "416675",
+      "callsign": "KLM4264",
+      "messages": 50,
+      "trust": 45,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "BEYOND_RADIO_HORIZON"
+      ]
+    },
+    {
+      "icao24": "4ece8f",
+      "callsign": "RYR1588",
+      "messages": 86,
+      "trust": 45,
+      "verdict": "likely spoofed",
+      "alerts": [
+        "GHOST_TRACK"
+      ]
+    },
+    {
+      "icao24": "43cd4b",
+      "callsign": "GPCVT",
+      "messages": 125,
+      "trust": 75,
+      "verdict": "suspicious",
+      "alerts": [
+        "GHOST_APPEARANCE"
+      ]
+    },
+    {
+      "icao24": "40bfca",
+      "callsign": "GBSMH",
+      "messages": 131,
+      "trust": 90,
+      "verdict": "trusted",
+      "alerts": [
+        "GHOST_DISAPPEARANCE"
+      ]
+    },
+    {
+      "icao24": "4216fd",
+      "callsign": "WZZ7638",
+      "messages": 407,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": [
+        "EMERGENCY_SQUAWK"
+      ]
+    },
+    {
+      "icao24": "43f169",
+      "callsign": "VIR4066",
+      "messages": 407,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "443a8f",
+      "callsign": "SHT2655",
+      "messages": 373,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "44941d",
+      "callsign": "SHT8292",
+      "messages": 177,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4c1c09",
+      "callsign": "TUI3824",
+      "messages": 313,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4bebb2",
+      "callsign": "RYR1683",
+      "messages": 389,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "443b02",
+      "callsign": "RYR6174",
+      "messages": 399,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "414b3c",
+      "callsign": "AFR9160",
+      "messages": 388,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "491624",
+      "callsign": "WZZ4170",
+      "messages": 392,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4222f8",
+      "callsign": "EZY4360",
+      "messages": 385,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4dfc96",
+      "callsign": "RYR5624",
+      "messages": 283,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4fb440",
+      "callsign": "BAW1693",
+      "messages": 343,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4b0aee",
+      "callsign": "SHT306",
+      "messages": 336,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "423d5a",
+      "callsign": "VIR8021",
+      "messages": 292,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4836f9",
+      "callsign": "SHT8472",
+      "messages": 258,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "428f21",
+      "callsign": "SHT5082",
+      "messages": 260,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4a27d2",
+      "callsign": "RYR4970",
+      "messages": 254,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "41eccc",
+      "callsign": "DLH1706",
+      "messages": 247,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4e5045",
+      "callsign": "VIR7767",
+      "messages": 224,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4b0810",
+      "callsign": "BAW8294",
+      "messages": 213,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "41c171",
+      "callsign": "KLM2191",
+      "messages": 209,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "435815",
+      "callsign": "RYR5121",
+      "messages": 207,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4fa281",
+      "callsign": "SHT3013",
+      "messages": 208,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4c7425",
+      "callsign": "VIR3810",
+      "messages": 186,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "468ef7",
+      "callsign": "SHT8582",
+      "messages": 190,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4f5da2",
+      "callsign": "SHT6495",
+      "messages": 174,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4b7a76",
+      "callsign": "RYR6574",
+      "messages": 130,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "417681",
+      "callsign": "EZY8328",
+      "messages": 127,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "47283e",
+      "callsign": "BAW5566",
+      "messages": 113,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "473cf5",
+      "callsign": "NAX3675",
+      "messages": 85,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "4028d5",
+      "callsign": "BAW1394",
+      "messages": 50,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    },
+    {
+      "icao24": "432881",
+      "callsign": "VIR4440",
+      "messages": 47,
+      "trust": 100,
+      "verdict": "trusted",
+      "alerts": []
+    }
+  ],
+  "alerts": [
+    {
+      "code": "DUPLICATE_ICAO",
+      "severity": "high",
+      "icao24": "41e558",
+      "callsign": "AFR69",
+      "time": 1796220301.0,
+      "lat": 51.59477,
+      "lon": -0.83646,
+      "message": "ICAO 41e558 transmitting from two places at once (~71 km apart, 96 interleaved switches)",
+      "evidence": {
+        "tracks": 2,
+        "switches": 96,
+        "separation_km": 71.1
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "FROZEN_POSITION",
+      "severity": "high",
+      "icao24": "4b50ac",
+      "callsign": "EZY7786",
+      "time": 1796220308.0,
+      "lat": 50.90371,
+      "lon": 0.89626,
+      "message": "Reported 292 kt but position frozen for 4 consecutive messages",
+      "evidence": {
+        "reported_speed_kt": 292
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "VELOCITY_MISMATCH",
+      "severity": "medium",
+      "icao24": "4b50ac",
+      "callsign": "EZY7786",
+      "time": 1796220314.0,
+      "lat": 50.90371,
+      "lon": 0.89626,
+      "message": "Reports 290 kt but moves at 138 kt",
+      "evidence": {
+        "reported_kt": 290,
+        "implied_kt": 138
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "POSITION_JUMP",
+      "severity": "high",
+      "icao24": "4b50ac",
+      "callsign": "EZY7786",
+      "time": 1796220421.0,
+      "lat": 50.96653,
+      "lon": 0.69009,
+      "message": "Position jumped 16.0 km in 6 s (implied 5,199 kt)",
+      "evidence": {
+        "jump_km": 16.0,
+        "seconds": 6.0,
+        "implied_speed_kt": 5199
+      },
+      "technique": "T0832 Manipulation of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4a48c2",
+      "callsign": "UAE8422",
+      "time": 1796220601.0,
+      "lat": 51.38673,
+      "lon": 0.06478,
+      "message": "Track appeared and vanished mid-coverage (35 km from receiver) after 6.0 min, away from any airport",
+      "evidence": {
+        "distance_km": 35,
+        "lifetime_min": 6.0
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "VELOCITY_MISMATCH",
+      "severity": "medium",
+      "icao24": "4a48c2",
+      "callsign": "UAE8422",
+      "time": 1796220623.0,
+      "lat": 51.3744,
+      "lon": 0.05344,
+      "message": "Reports 486 kt but moves at 140 kt",
+      "evidence": {
+        "reported_kt": 486,
+        "implied_kt": 140
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "BEYOND_RADIO_HORIZON",
+      "severity": "high",
+      "icao24": "416675",
+      "callsign": "KLM4264",
+      "time": 1796220701.0,
+      "lat": 50.29914,
+      "lon": -3.49426,
+      "message": "Received from 250 km at 3,000 ft, but line-of-sight limit is 141 km",
+      "evidence": {
+        "distance_km": 250,
+        "horizon_km": 141,
+        "altitude_ft": 3000
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "POSITION_JUMP",
+      "severity": "high",
+      "icao24": "44c123",
+      "callsign": "WZZ9558",
+      "time": 1796220902.0,
+      "lat": 51.3633,
+      "lon": 1.59038,
+      "message": "Position jumped 44.0 km in 6 s (implied 14,240 kt)",
+      "evidence": {
+        "jump_km": 44.0,
+        "seconds": 6.0,
+        "implied_speed_kt": 14240
+      },
+      "technique": "T0832 Manipulation of View"
+    },
+    {
+      "code": "VELOCITY_MISMATCH",
+      "severity": "medium",
+      "icao24": "44c123",
+      "callsign": "WZZ9558",
+      "time": 1796220902.0,
+      "lat": 51.3633,
+      "lon": 1.59038,
+      "message": "Reports 470 kt but moves at 3473 kt",
+      "evidence": {
+        "reported_kt": 470,
+        "implied_kt": 3473
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "POSITION_JUMP",
+      "severity": "high",
+      "icao24": "44c123",
+      "callsign": "WZZ9558",
+      "time": 1796220961.0,
+      "lat": 50.92579,
+      "lon": 1.18338,
+      "message": "Position jumped 46.1 km in 6 s (implied 14,927 kt)",
+      "evidence": {
+        "jump_km": 46.1,
+        "seconds": 6.0,
+        "implied_speed_kt": 14927
+      },
+      "technique": "T0832 Manipulation of View"
+    },
+    {
+      "code": "GHOST_APPEARANCE",
+      "severity": "medium",
+      "icao24": "43cd4b",
+      "callsign": "GPCVT",
+      "time": 1796220994.5,
+      "lat": 50.84511,
+      "lon": -0.29315,
+      "message": "Track appeared airborne 31 km from the receiver, inside coverage and away from any airport",
+      "evidence": {
+        "distance_km": 31,
+        "altitude_ft": 800
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "ALTITUDE_JUMP",
+      "severity": "high",
+      "icao24": "4a8d41",
+      "callsign": "SHT5806",
+      "time": 1796221039.2,
+      "lat": 51.16381,
+      "lon": 0.33829,
+      "message": "Altitude changed -9,593 ft in 6 s (-95,925 ft/min)",
+      "evidence": {
+        "change_ft": -9593,
+        "rate_fpm": -95925
+      },
+      "technique": "T0832 Manipulation of View"
+    },
+    {
+      "code": "BARO_GEO_DIVERGENCE",
+      "severity": "medium",
+      "icao24": "4a8d41",
+      "callsign": "SHT5806",
+      "time": 1796221050.2,
+      "lat": 51.16492,
+      "lon": 0.36573,
+      "message": "GPS and barometric altitude disagree by 9,851 ft more than usual",
+      "evidence": {
+        "deviation_ft": 9851
+      },
+      "technique": "T0832 Manipulation of View"
+    },
+    {
+      "code": "EMERGENCY_SQUAWK",
+      "severity": "info",
+      "icao24": "4216fd",
+      "callsign": "WZZ7638",
+      "time": 1796221102.0,
+      "lat": 51.70355,
+      "lon": -0.45984,
+      "message": "Squawking 7700 (general emergency): verify with ATC before acting",
+      "evidence": {
+        "squawk": "7700"
+      },
+      "technique": "T0856 Spoof Reporting Message (if not genuine)"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4ece8f",
+      "callsign": "RYR1588",
+      "time": 1796221201.0,
+      "lat": 51.19093,
+      "lon": -0.89143,
+      "message": "Track appeared and vanished mid-coverage (50 km from receiver) after 8.0 min, away from any airport",
+      "evidence": {
+        "distance_km": 50,
+        "lifetime_min": 8.0
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_DISAPPEARANCE",
+      "severity": "low",
+      "icao24": "40bfca",
+      "callsign": "GBSMH",
+      "time": 1796221956.9,
+      "lat": 50.88209,
+      "lon": -0.27781,
+      "message": "Track vanished airborne 27 km from the receiver, inside coverage",
+      "evidence": {
+        "distance_km": 27
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "41536c",
+      "callsign": "EZY2014",
+      "time": 1796222001.5,
+      "lat": 50.88661,
+      "lon": -0.07725,
+      "message": "Track appeared and vanished mid-coverage (27 km from receiver) after 3.0 min, away from any airport",
+      "evidence": {
+        "distance_km": 27,
+        "lifetime_min": 3.0
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "41536c",
+      "callsign": "EZY2014",
+      "time": 1796222001.5,
+      "lat": 50.88661,
+      "lon": -0.07725,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4332e4",
+      "callsign": "WZZ6157",
+      "time": 1796222010.9,
+      "lat": 50.95499,
+      "lon": 0.04828,
+      "message": "Track appeared and vanished mid-coverage (24 km from receiver) after 3.0 min, away from any airport",
+      "evidence": {
+        "distance_km": 24,
+        "lifetime_min": 3.0
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "4332e4",
+      "callsign": "WZZ6157",
+      "time": 1796222010.9,
+      "lat": 50.95499,
+      "lon": 0.04828,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4541d0",
+      "callsign": "SHT9392",
+      "time": 1796222014.1,
+      "lat": 50.81855,
+      "lon": 0.0414,
+      "message": "Track appeared and vanished mid-coverage (37 km from receiver) after 2.8 min, away from any airport",
+      "evidence": {
+        "distance_km": 37,
+        "lifetime_min": 2.8
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "4541d0",
+      "callsign": "SHT9392",
+      "time": 1796222014.1,
+      "lat": 50.81855,
+      "lon": 0.0414,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "470833",
+      "callsign": "UAE2593",
+      "time": 1796222015.0,
+      "lat": 50.81077,
+      "lon": 0.15018,
+      "message": "Track appeared and vanished mid-coverage (41 km from receiver) after 2.9 min, away from any airport",
+      "evidence": {
+        "distance_km": 41,
+        "lifetime_min": 2.9
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "470833",
+      "callsign": "UAE2593",
+      "time": 1796222015.0,
+      "lat": 50.81077,
+      "lon": 0.15018,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4c9430",
+      "callsign": "EZY2503",
+      "time": 1796222023.0,
+      "lat": 50.93995,
+      "lon": 0.12382,
+      "message": "Track appeared and vanished mid-coverage (29 km from receiver) after 3.0 min, away from any airport",
+      "evidence": {
+        "distance_km": 29,
+        "lifetime_min": 3.0
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "4c9430",
+      "callsign": "EZY2503",
+      "time": 1796222023.0,
+      "lat": 50.93995,
+      "lon": 0.12382,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "47b7ac",
+      "callsign": "KLM9050",
+      "time": 1796222025.2,
+      "lat": 50.91861,
+      "lon": -0.02314,
+      "message": "Track appeared and vanished mid-coverage (25 km from receiver) after 2.9 min, away from any airport",
+      "evidence": {
+        "distance_km": 25,
+        "lifetime_min": 2.9
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "47b7ac",
+      "callsign": "KLM9050",
+      "time": 1796222025.2,
+      "lat": 50.91861,
+      "lon": -0.02314,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "48bc5d",
+      "callsign": "VIR6807",
+      "time": 1796222027.8,
+      "lat": 50.86176,
+      "lon": -0.10478,
+      "message": "Track appeared and vanished mid-coverage (29 km from receiver) after 2.9 min, away from any airport",
+      "evidence": {
+        "distance_km": 29,
+        "lifetime_min": 2.9
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "48bc5d",
+      "callsign": "VIR6807",
+      "time": 1796222027.8,
+      "lat": 50.86176,
+      "lon": -0.10478,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "43592b",
+      "callsign": "NAX2999",
+      "time": 1796222033.8,
+      "lat": 50.81381,
+      "lon": 0.05671,
+      "message": "Track appeared and vanished mid-coverage (38 km from receiver) after 2.9 min, away from any airport",
+      "evidence": {
+        "distance_km": 38,
+        "lifetime_min": 2.9
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "43592b",
+      "callsign": "NAX2999",
+      "time": 1796222033.8,
+      "lat": 50.81381,
+      "lon": 0.05671,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "46af76",
+      "callsign": "AFR2661",
+      "time": 1796222034.1,
+      "lat": 50.87614,
+      "lon": -0.00977,
+      "message": "Track appeared and vanished mid-coverage (29 km from receiver) after 2.9 min, away from any airport",
+      "evidence": {
+        "distance_km": 29,
+        "lifetime_min": 2.9
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "46af76",
+      "callsign": "AFR2661",
+      "time": 1796222034.1,
+      "lat": 50.87614,
+      "lon": -0.00977,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "45b6b4",
+      "callsign": "VIR3857",
+      "time": 1796222034.6,
+      "lat": 50.96363,
+      "lon": 0.06925,
+      "message": "Track appeared and vanished mid-coverage (25 km from receiver) after 2.8 min, away from any airport",
+      "evidence": {
+        "distance_km": 25,
+        "lifetime_min": 2.8
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "45b6b4",
+      "callsign": "VIR3857",
+      "time": 1796222034.6,
+      "lat": 50.96363,
+      "lon": 0.06925,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4ea756",
+      "callsign": "DLH5298",
+      "time": 1796222036.4,
+      "lat": 50.87123,
+      "lon": -0.01666,
+      "message": "Track appeared and vanished mid-coverage (30 km from receiver) after 2.9 min, away from any airport",
+      "evidence": {
+        "distance_km": 30,
+        "lifetime_min": 2.9
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "4ea756",
+      "callsign": "DLH5298",
+      "time": 1796222036.4,
+      "lat": 50.87123,
+      "lon": -0.01666,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    },
+    {
+      "code": "GHOST_TRACK",
+      "severity": "high",
+      "icao24": "4fe726",
+      "callsign": "TUI560",
+      "time": 1796222038.9,
+      "lat": 50.83581,
+      "lon": -0.01332,
+      "message": "Track appeared and vanished mid-coverage (33 km from receiver) after 3.0 min, away from any airport",
+      "evidence": {
+        "distance_km": 33,
+        "lifetime_min": 3.0
+      },
+      "technique": "T0856 Spoof Reporting Message"
+    },
+    {
+      "code": "GHOST_SWARM",
+      "severity": "critical",
+      "icao24": "4fe726",
+      "callsign": "TUI560",
+      "time": 1796222038.9,
+      "lat": 50.83581,
+      "lon": -0.01332,
+      "message": "One of 12 new tracks that appeared within 60 s in a 30 km area",
+      "evidence": {
+        "swarm_size": 12,
+        "members": [
+          "41536c",
+          "4332e4",
+          "43592b",
+          "4541d0",
+          "45b6b4",
+          "46af76",
+          "470833",
+          "47b7ac",
+          "48bc5d",
+          "4c9430",
+          "4ea756",
+          "4fe726"
+        ]
+      },
+      "technique": "T0815 Denial of View"
+    }
+  ]
+}

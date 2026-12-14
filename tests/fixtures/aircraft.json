@@ -1,0 +1,11 @@
+{
+  "now": 1796220000.0,
+  "messages": 182344,
+  "aircraft": [
+    {"hex": "406b3c", "flight": "EZY45GH ", "alt_baro": 35000, "alt_geom": 35450, "gs": 450.0,
+     "track": 121.3, "baro_rate": 0, "squawk": "4512", "lat": 51.402, "lon": -0.512, "seen_pos": 0.4, "seen": 0.1},
+    {"hex": "4007f2", "flight": "BAW2614 ", "alt_baro": "ground", "gs": 12.0, "track": 257.0,
+     "squawk": "2000", "lat": 51.1517, "lon": -0.1667, "seen_pos": 1.2, "seen": 0.3},
+    {"hex": "40762a", "alt_baro": 12000, "seen": 3.0}
+  ]
+}
